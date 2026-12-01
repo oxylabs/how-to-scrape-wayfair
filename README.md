@@ -1,6 +1,6 @@
 # How to Scrape Product Data From Wayfair: A Step-by-Step Guide
 
-[![Wayfair ](https://raw.githubusercontent.com/oxylabs/how-to-scrape-wayfair/refs/heads/main/Wayfair-Scraper-API-1090x275.png)](https://oxylabs.io/products/scraper-api/ecommerce/wayfair?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-wayfair&utm_campaign=banner&groupid=877)
+[![how-to-scrape-wayfair](https://raw.githubusercontent.com/oxylabs/how-to-scrape-wayfair/refs/heads/main/oxylabs-banner.png)](https://oxylabs.io/products/scraper-api/ecommerce/wayfair?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-wayfair&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-wayfair&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
