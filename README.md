@@ -10,6 +10,30 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
+- [What is Wayfair scraping?](#what-is-wayfair-scraping)
+- [Introduction](#introduction)
+- [Overview of Wayfair page layout](#overview-of-wayfair-page-layout)
+- [Step 1 - setting up the project environment](#step-1---setting-up-the-project-environment)
+- [Step 2 - Fetching product data](#step-2---fetching-product-data)
+- [Step 3 - Parsing data](#step-3---parsing-data)
+- [Step 4 - Exporting data](#step-4---exporting-data)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Learn more](#learn-more)
+- [Contacts](#contacts)
+
+## What is Wayfair scraping?
+
+Scraping Wayfair means collecting public furniture and homeware listings — title, price, rating and
+the rest of the product record — into a dataset, instead of comparing pages by hand.
+
+Wayfair is a useful worked example because it shows all three difficulties at once: search pages,
+product pages and a CAPTCHA page, which this tutorial covers before writing a single selector.
+Knowing which of the three you received is most of the debugging.
+
+> **About this guide:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. It is kept for customers who already use Web Scraper API. If you are new to Oxylabs, use [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-wayfair&groupid=877) and the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-wayfair&groupid=877) instead.
+
 ## Introduction
 
 The following Python tutorial will explore how to scrape data from Wayfair using [<u>Oxylabs Wayfair Scraper API</u>](https://oxylabs.io/products/scraper-api/ecommerce/wayfair?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-wayfair&groupid=877). Read on for the page layout overview, project environment preparation, fetching the Wayfair product page for data extraction, and export to CSV or JSON format.
@@ -270,3 +294,59 @@ Building a scraper that can send requests as an actual browser and mimic human b
 
 With Wayfair Scraper API, you can shift your focus where it matters most - data analysis - instead of dealing with technicalities. 
 
+## Practical use cases
+
+| Use case | What you collect |
+| --- | --- |
+| Furniture price monitoring | Price and discount per SKU over time |
+| Assortment research | What is listed in a category, and how it is described |
+| Rating analysis | Review scores and counts per product |
+| Competitive benchmarking | Comparable items across retailers |
+| Supplier and brand tracking | Which brands appear in which categories |
+| Dataset building | Structured rows exported to CSV or JSON |
+
+## Why choose Oxylabs?
+
+- **Access handled for you:** JavaScript rendering, proxy rotation and traffic challenges are the service's problem, not your code's.
+- **Built for scale:** the same infrastructure behind millions of daily requests, with a 195+ country proxy pool underneath.
+- **Output you can use:** Markdown, HTML, structured JSON or a screenshot, chosen per request.
+- **Pay for results, not attempts:** you are charged for successfully delivered results — see [pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-wayfair&groupid=877).
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### Why did I get a CAPTCHA page instead of a product?
+
+Because the request was challenged. The tutorial shows what that page looks like so you can tell it
+apart from a layout change — the two look identical to a parser.
+
+### Which fields does this tutorial extract?
+
+Title, price and rating, each built as its own parsing step before being combined.
+
+### Can I export to CSV and JSON?
+
+Yes — step 4 covers both.
+
+### Do I need a browser to scrape Wayfair?
+
+Not with this approach: the fetch and any rendering happen server-side, so there is no browser to
+run or keep patched.
+
+### Is scraping Wayfair legal?
+
+Public product data is generally collectable; the site's terms still apply. Take legal advice for
+anything commercially important.
+
+## Learn more
+
+- [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-wayfair&groupid=877)
+- [Pricing](https://oxylabs.io/products/web-api/scrape/pricing?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-wayfair&groupid=877)
+- [Integrations and code examples](https://oxylabs.io/resources/integrations?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-wayfair&groupid=877)
+- [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-wayfair&groupid=877)
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=how-to-scrape-wayfair&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
